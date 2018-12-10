@@ -4,3 +4,4 @@ Here some tips:
 
 * [[vtuner-satip|vtuner-pids]] increase pids limit.
 * [[Panasonic Viera TV artifacts]] option
+* [[DAB+ with SAT>IP]] DAB Radio via Satellite
