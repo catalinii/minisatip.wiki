@@ -1,0 +1,1 @@
+older Panasonic TV's like the TX-55ASW754 need a lower threshold, here I need -H5:50 with a LAN delay of 4ms due the Ethernet uplink is via MOCA 2.0 adapters. 
