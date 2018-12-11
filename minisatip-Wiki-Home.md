@@ -7,3 +7,4 @@ Here some tips:
 * [[DAB+ with SAT>IP]] DAB Radio via Satellite
 * [[SAT>IP with VLAN's]] use SAT>IP in different broadcast domains
 * [[find SAT IP servers in the local Network]] detect SAT>IP servers
+* [[minisatip as multicast streamer]] multicast streaming
