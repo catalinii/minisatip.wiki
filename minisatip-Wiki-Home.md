@@ -6,3 +6,4 @@ Here some tips:
 * [[Panasonic Viera TV artifacts]] option
 * [[DAB+ with SAT>IP]] DAB Radio via Satellite
 * [[SAT>IP with VLAN's]] use SAT>IP in different broadcast domains
+* [[find SAT>IP server in the local Network]]
