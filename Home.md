@@ -9,3 +9,4 @@ Here some tips:
 * [[find SAT IP servers in the local Network]] detect SAT>IP servers
 * [[minisatip as multicast streamer]] multicast streaming
 * [[SAT>IP channel scan]] SAT>IP channel scan
+* [[SAT>IP satfinder app]] SAT>IP satfinder
