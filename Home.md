@@ -10,3 +10,4 @@ Here some tips:
 * [[minisatip as multicast streamer]] multicast streaming
 * [[SAT>IP channel scan]] SAT>IP channel scan
 * [[SAT>IP satfinder app]] SAT>IP satfinder
+* [[DDCI and usb2ci]] DDCI and usb2ci
