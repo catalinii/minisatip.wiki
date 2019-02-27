@@ -1,6 +1,7 @@
 Welcome to the minisatip wiki!
 
 Here some tips:
+Stargazers over time
 [![Stargazers over time](https://starcharts.herokuapp.com/catalinii/minisatip.svg)](https://starcharts.herokuapp.com/catalinii/minisatip)
 * [[vtuner-satip|vtuner-pids]] increase pids limit.
 * [[Panasonic Viera TV artifacts]] option
