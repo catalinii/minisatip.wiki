@@ -1,7 +1,11 @@
 Welcome to the minisatip wiki!
 
 Here some tips:
+
 Stargazers over time
+[![GitHub issues](https://img.shields.io/github/issues/pkuvcl/davs2.svg)](https://github.com/catalinii/minisatip/issues)
+[![GitHub forks](https://img.shields.io/github/forks/pkuvcl/davs2.svg)](https://github.com/catalinii/minisatip/network)
+[![GitHub stars](https://img.shields.io/github/stars/pkuvcl/davs2.svg)](https://github.com/catalinii/minisatip/stargazers)
 [![Stargazers over time](https://starcharts.herokuapp.com/catalinii/minisatip.svg)](https://starcharts.herokuapp.com/catalinii/minisatip)
 * [[vtuner-satip|vtuner-pids]] increase pids limit.
 * [[Panasonic Viera TV artifacts]] option
