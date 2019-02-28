@@ -1,4 +1,4 @@
-Welcome to the minisatip wiki!
+Welcome to the minisatip SAT>IP Wiki!
 
 Stargazers over time
 [![GitHub issues](https://img.shields.io/github/issues/catalinii/minisatip.svg)](https://github.com/catalinii/minisatip/issues)
