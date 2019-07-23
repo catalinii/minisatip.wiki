@@ -1,0 +1,1 @@
+https://de.wikipedia.org/wiki/Sat-over-IP-Technik
