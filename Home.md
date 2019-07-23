@@ -7,6 +7,7 @@ Stargazers over time
 [![Stargazers over time](https://starchart.cc/catalinii/minisatip.svg)](https://starchart.cc/catalinii/minisatip)
 
 Here some tips:
+* [[general info about SAT>IP]] https://de.wikipedia.org/wiki/Sat-over-IP-Technik
 * [[vtuner-satip|vtuner-pids]] increase pids limit.
 * [[Panasonic Viera TV artifacts]] option
 * [[DAB+ with SAT>IP]] DAB Radio via Satellite
