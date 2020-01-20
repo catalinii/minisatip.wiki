@@ -7,14 +7,14 @@ Stargazers over time
 [![Stargazers over time](https://starchart.cc/catalinii/minisatip.svg)](https://starchart.cc/catalinii/minisatip)
 
 Here some tips:
-* [[general info about SAT>IP]] https://de.wikipedia.org/wiki/Sat-over-IP-Technik
+* [[general info about SAT IP]] https://de.wikipedia.org/wiki/Sat-over-IP-Technik
 * [[vtuner-satip|vtuner-pids]] increase pids limit.
 * [[Panasonic Viera TV artifacts]] option
-* [[DAB with SAT>IP]] DAB Radio via Satellite
+* [[DAB with SAT IP]] DAB Radio via Satellite
 * [[SAT>IP with VLAN's]] use SAT>IP in different broadcast domains
 * [[find SAT IP servers in the local Network]] detect SAT>IP servers
 * [[minisatip as multicast streamer]] multicast streaming
-* [[SAT>IP channel scan]] SAT>IP channel scan
-* [[SAT>IP satfinder app]] SAT>IP satfinder
+* [[SAT IP channel scan]] SAT>IP channel scan
+* [[SAT IP satfinder app]] SAT>IP satfinder
 * [[DDCI and usb2ci]] DDCI and usb2ci
 * [[Channel Sort for TV's]] chansort
