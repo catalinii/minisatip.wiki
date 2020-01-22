@@ -3,7 +3,7 @@ This is only give a idea howto get it work.
 For Multicast Routing use mcproxy and for mdns avahi.
 So SAT>IP and AirPlay is working.
 
-
+````
 okpg install mcproxy
 
 rm -f /etc/config/mcproxy
@@ -36,3 +36,4 @@ avahi-daemon.conf
 
 allow-interfaces=br-lan,eth0.20
 enable-reflector=yes
+````
