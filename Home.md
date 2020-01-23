@@ -18,3 +18,4 @@ Here some tips:
 * [[SAT IP satfinder app]] SAT>IP satfinder
 * [[DDCI and usb2ci]] DDCI and usb2ci
 * [[Channel Sort for TV's]] chansort
+* [[VPN Zerotier]] Zerotier VPN
