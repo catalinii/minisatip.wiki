@@ -1,0 +1,1 @@
+https://discourse.coreelec.org/t/sat-ip-settings-for-digibit-r1-and-tvheadend/5490/21
