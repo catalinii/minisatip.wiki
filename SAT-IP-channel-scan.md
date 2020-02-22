@@ -3,3 +3,6 @@ https://www.vdr-portal.de/forum/index.php?thread/132358-channel-scan-f%C3%BCr-sa
 
 for VDR you can use
 https://bitbucket.org/ua0lnj/channelscan
+
+or you get it from kingofsat like:
+https://github.com/localhosthack0r/kingofsat2satip
