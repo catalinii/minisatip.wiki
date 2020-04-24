@@ -7,7 +7,7 @@ If you use "vtuner-satip" with minisatip, you need to know that this virtual tun
 If you like to use **ONLY** the vtuner-satip in your device then you can modify this limit.  
 Here how to do:
 
-* Clone the vtuner-satip (http://code.google.com/p/satip/)
+* Clone the vtuner-satip (https://github.com/Leatherface75/satip)(http://code.google.com/p/satip/)
 
 * Edit these files:
 
