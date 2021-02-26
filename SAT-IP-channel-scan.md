@@ -10,6 +10,9 @@ https://github.com/localhosthack0r/kingofsat2satip
 another tool is wirbelscan
 
 cd /usr/src
+
 wget https://www.gen2vdr.de/wirbel/w_scan_cpp/w_scan_cpp-20210218-binary-x86_64.tar.bz2
+
 tar xf  w_scan_cpp-20210218-binary-x86_64.tar.bz2
+
 ./w_scan_cpp -fc -cDE --satip
