@@ -16,7 +16,7 @@ Here some tips:
 * [[minisatip as multicast streamer]] multicast streaming
 * [[SAT IP channel scan]] SAT>IP channel scan
 * [[SAT IP satfinder app]] SAT>IP satfinder
-* [[minisatip no root]] run minisatip under systemd as no root user
+* [[run minisatip under systemd as no root user]] run minisatip under systemd as no root user
 * [[DDCI and usb2ci]] DDCI and usb2ci
 * [[Channel Sort for TV's]] chansort
 * [[VPN Zerotier]] Zerotier VPN
