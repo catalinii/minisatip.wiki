@@ -21,3 +21,4 @@ Here some tips:
 * [[DDCI and usb2ci]] DDCI and usb2ci
 * [[Channel Sort for TV's]] chansort
 * [[VPN Zerotier]] Zerotier VPN
+* [[Blockstream SAT>IP]] Blockstream SAT>IP
