@@ -10,7 +10,7 @@ Here some tips:
 * [[general info about SAT IP]] https://de.wikipedia.org/wiki/Sat-over-IP-Technik
 * [[vtuner-satip|vtuner-pids]] increase pids limit.
 * [[Panasonic Viera TV artifacts]] option
-* [[MPEG-TS Clients]] configuration
+* [[MPEG-TS Clients]] configuration with decryption
 * [[DAB with SAT IP]] DAB Radio via Satellite
 * [[SAT IP with VLAN's]] use SAT>IP in different broadcast domains
 * [[find SAT IP servers in the local Network]] detect SAT>IP servers
