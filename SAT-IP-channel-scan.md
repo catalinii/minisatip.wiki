@@ -33,7 +33,9 @@ Search channels in minisatip (country Germany)
 
 # Plex
 
-Run minisatip. Add a DVR in Plex and follow the steps.
+Run minisatip. Add a DVR in Plex and follow the steps. 
+
+Note: minisatip don't export EPG Guide in xmltv format.
 
 # Obsolete forms
 
